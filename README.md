@@ -1,1 +1,9 @@
 # Verification-of-engineering-forms
+Question item	Cause analysis	Correction method
+Android fonts are too large	Android Chrome includes built-in "Font Boosting" and the mobile version's titles, buttons, and input boxes have larger font sizes	Comprehensive addition text-size-adjust: 100% and max-height: 999999px close Chrome Font Boosting ;Comprehensive addition(≤ 680px)Recalibrate fonts (body 13.5px, item title 14.5px, options/buttons 13–13.5px, input box 14px, with 16px anti-scaling only for iOS)
+After completion, you cannot enter the access screen	Long forms (such as "Contract Presentation Items" exceeding 20,000px) capturing the entire canvas at once will cause the entire canvas to be interrupted due to exceeding the Android GPU canvas limit or insufficient memory, preventing the access window from popping up; Also fixed the safe Scro llTop() recursion error	Switching to segmented capture (capturing up to 2 pages of A4 height at a time, releasing Canvas memory upon completion) and streamlining .a4-export layout to reduce page count, adding progress prompts to buttons and anti-link lock to ensure stable access windows on Android devices
+Not canceled first LINE 、Must be selected JPG/PDF Save and then pop up LINE Button	In the old version, clicking "Save JPG" would directly trigger Android sharing (including LINE), and canceling midway would interrupt the process	1. The bottom action bar has removed the LINE button, leaving only "Confirm Completed (A4 archive *.JPG / *. PDF）」
+
+2. When entering the access window, completely hide the LINE button, first showing the JPG/PDF save button from step 1
+
+3. Click Save JPG (instead of directly downloading the image file without the sharing menu popping up in advance) or PDF, then the "💬  Send Now via LINE" button from step 2 will open and automatically scroll to the visible location. Clicking will directly import the newly saved JPG or PDF file for sharing
