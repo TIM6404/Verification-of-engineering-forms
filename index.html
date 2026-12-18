@@ -230,162 +230,6 @@
       grid-template-columns: repeat(2, 1fr);
       gap: 12px;
     }
-    @media (max-width: 680px) {
-      body {
-        font-size: 13.5px;
-        line-height: 1.45;
-      }
-      .grid-3, .grid-2 {
-        grid-template-columns: 1fr;
-        gap: 10px;
-      }
-      .app-container {
-        padding: 12px 10px calc(92px + env(safe-area-inset-bottom, 0px)) 10px;
-      }
-      .app-header {
-        margin-bottom: 12px;
-        gap: 8px;
-      }
-      .app-title {
-        font-size: 16.5px;
-        gap: 6px;
-        flex-wrap: wrap;
-      }
-      .badge-pill {
-        font-size: 11.5px;
-        padding: 3px 9px;
-      }
-      .neu-card {
-        padding: 14px 12px;
-        margin-bottom: 14px;
-        border-radius: 16px;
-      }
-      .neu-card h2, #activeSheetTitle {
-        font-size: 16px !important;
-      }
-      .neu-card-sm {
-        padding: 12px 13px;
-        margin-bottom: 10px;
-      }
-      .project-meta h3 {
-        font-size: 15px;
-      }
-      .project-meta p {
-        font-size: 12.5px;
-      }
-      label.field-label {
-        font-size: 12.5px;
-        margin-bottom: 4px;
-      }
-      .neu-inset {
-        font-size: 14px;
-        padding: 9px 11px;
-        min-height: 40px;
-      }
-      .neu-btn {
-        font-size: 13.5px;
-        padding: 9px 12px;
-        min-height: 40px;
-      }
-      .sheet-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 8px;
-      }
-      .sheet-tab {
-        font-size: 13.5px;
-        min-height: 42px;
-        padding: 9px 8px;
-      }
-      .section-banner {
-        font-size: 14.5px;
-        padding: 10px 12px;
-        margin: 14px 0 10px 0;
-      }
-      .sub-cat-header {
-        font-size: 13.5px;
-        margin: 10px 0 6px 2px;
-      }
-      .check-row {
-        padding: 12px;
-        gap: 8px;
-        margin-bottom: 10px;
-      }
-      .check-row-header {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 8px;
-      }
-      .check-title {
-        font-size: 14.5px;
-        line-height: 1.4;
-      }
-      .check-subtext {
-        font-size: 12.5px;
-      }
-      .check-hint {
-        font-size: 12px;
-      }
-      .toggle-group {
-        width: 100%;
-        gap: 7px;
-      }
-      .toggle-group .neu-radio {
-        flex: 1 1 auto;
-        font-size: 13.5px;
-        padding: 7px 10px;
-        min-height: 38px;
-      }
-      .chip-wrap {
-        gap: 6px;
-      }
-      .neu-chip {
-        font-size: 13px;
-        padding: 6px 10px;
-        min-height: 34px;
-      }
-      .project-actions {
-        width: 100%;
-      }
-      .project-actions .neu-btn {
-        flex: 1;
-      }
-      .bottom-bar {
-        padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px)) 12px;
-      }
-      .bottom-bar .neu-btn {
-        width: 100%;
-        font-size: 14px;
-        padding: 10px 12px;
-      }
-      .modal-card {
-        padding: 16px 14px;
-      }
-      .modal-card h3 {
-        font-size: 16.5px !important;
-      }
-      .modal-footer-actions {
-        flex-direction: column;
-      }
-      .modal-footer-actions .neu-btn {
-        width: 100%;
-      }
-      .toast {
-        font-size: 13px;
-        padding: 10px 14px;
-      }
-      .line-browser-banner {
-        font-size: 12.5px;
-        padding: 8px 10px;
-      }
-    }
-    /* Keep 16px on iOS Safari inputs to avoid iOS auto-zoom without enlarging Android */
-    @supports (-webkit-touch-callout: none) {
-      @media (max-width: 680px) {
-        .neu-inset {
-          font-size: 16px;
-        }
-      }
-    }
     .bottom-confirm-btn {
       width: 100%;
       max-width: 520px;
@@ -413,6 +257,83 @@
     @keyframes fadeSlideUp {
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
+    }
+    .export-gallery-wrap {
+      margin: 10px 0 12px 0;
+      padding: 10px;
+      border-radius: var(--radius-sm);
+      box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+    }
+    .export-gallery-tip {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+    .export-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+      gap: 8px;
+      max-height: 220px;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 2px;
+    }
+    .export-page-card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 5px;
+      border: 1px solid #cbd5e1;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .export-page-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      display: block;
+      -webkit-touch-callout: default;
+      user-select: auto;
+      -webkit-user-select: auto;
+    }
+    .export-page-btn {
+      border: none;
+      background: #eff6ff;
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 6px;
+      border-radius: 6px;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .debug-box {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--text-sub);
+      background: rgba(255,255,255,0.65);
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+    .debug-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text-main);
+      outline: none;
+    }
+    .debug-log-pre {
+      margin: 6px 0 0 0;
+      white-space: pre-wrap;
+      word-break: break-all;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: #334155;
+      max-height: 140px;
+      overflow-y: auto;
     }
 
     /* Project Card */
@@ -755,6 +676,163 @@
       margin-bottom: 6px;
     }
 
+    @media (max-width: 680px) {
+      body {
+        font-size: 13.5px;
+        line-height: 1.45;
+      }
+      .grid-3, .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .app-container {
+        padding: 12px 10px calc(92px + env(safe-area-inset-bottom, 0px)) 10px;
+      }
+      .app-header {
+        margin-bottom: 12px;
+        gap: 8px;
+      }
+      .app-title {
+        font-size: 16.5px;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .badge-pill {
+        font-size: 11.5px;
+        padding: 3px 9px;
+      }
+      .neu-card {
+        padding: 14px 12px;
+        margin-bottom: 14px;
+        border-radius: 16px;
+      }
+      .neu-card h2, #activeSheetTitle {
+        font-size: 16px !important;
+      }
+      .neu-card-sm {
+        padding: 12px 13px;
+        margin-bottom: 10px;
+      }
+      .project-meta h3 {
+        font-size: 15px;
+      }
+      .project-meta p {
+        font-size: 12.5px;
+      }
+      label.field-label {
+        font-size: 12.5px;
+        margin-bottom: 4px;
+      }
+      .neu-inset {
+        font-size: 14px;
+        padding: 9px 11px;
+        min-height: 40px;
+      }
+      .neu-btn {
+        font-size: 13.5px;
+        padding: 9px 12px;
+        min-height: 40px;
+      }
+      .sheet-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+      .sheet-tab {
+        font-size: 13.5px;
+        min-height: 42px;
+        padding: 9px 8px;
+      }
+      .section-banner {
+        font-size: 14.5px;
+        padding: 10px 12px;
+        margin: 14px 0 10px 0;
+      }
+      .sub-cat-header {
+        font-size: 13.5px;
+        margin: 10px 0 6px 2px;
+      }
+      .check-row {
+        padding: 12px;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .check-row-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .check-title {
+        font-size: 14.5px;
+        line-height: 1.4;
+      }
+      .check-subtext {
+        font-size: 12.5px;
+      }
+      .check-hint {
+        font-size: 12px;
+      }
+      .toggle-group {
+        width: 100%;
+        gap: 7px;
+      }
+      .toggle-group .neu-radio {
+        flex: 1 1 auto;
+        font-size: 13.5px;
+        padding: 7px 10px;
+        min-height: 38px;
+      }
+      .chip-wrap {
+        gap: 6px;
+      }
+      .neu-chip {
+        font-size: 13px;
+        padding: 6px 10px;
+        min-height: 34px;
+      }
+      .project-actions {
+        width: 100%;
+      }
+      .project-actions .neu-btn {
+        flex: 1;
+      }
+      .bottom-bar {
+        padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px)) 12px;
+      }
+      .bottom-bar .neu-btn {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 12px;
+      }
+      .modal-card {
+        padding: 16px 14px;
+      }
+      .modal-card h3 {
+        font-size: 16.5px !important;
+      }
+      .modal-footer-actions {
+        flex-direction: column;
+      }
+      .modal-footer-actions .neu-btn {
+        width: 100%;
+      }
+      .toast {
+        font-size: 13px;
+        padding: 10px 14px;
+      }
+      .line-browser-banner {
+        font-size: 12.5px;
+        padding: 8px 10px;
+      }
+    }
+    /* Keep 16px on iOS Safari inputs to avoid iOS auto-zoom without enlarging Android */
+    @supports (-webkit-touch-callout: none) {
+      @media (max-width: 680px) {
+        .neu-inset {
+          font-size: 16px;
+        }
+      }
+    }
+
     /* A4 列印/匯出最佳化樣式（緊湊排版，大幅減少頁數並避免安卓記憶體溢位） */
     .a4-exporting {
       width: 794px !important;
@@ -764,6 +842,24 @@
       border-radius: 0 !important;
       padding: 18px 22px !important;
       font-size: 13px !important;
+    }
+    .a4-exporting .grid-2 {
+      grid-template-columns: repeat(2, 1fr) !important;
+      gap: 10px !important;
+    }
+    .a4-exporting .grid-3 {
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 10px !important;
+    }
+    .a4-exporting .check-row-header {
+      flex-direction: row !important;
+      align-items: center !important;
+    }
+    .a4-exporting .toggle-group {
+      width: auto !important;
+    }
+    .a4-exporting .toggle-group .neu-radio {
+      flex: 0 0 auto !important;
     }
     .a4-exporting .section-banner {
       padding: 7px 12px !important;
@@ -951,24 +1047,33 @@
 <div class="modal-backdrop" id="exportResultModal" onclick="if(event.target===this) closeModal('exportResultModal')">
   <div class="modal-card">
     <h3 style="margin-top:0; color:var(--success); font-size:19px;">✅ 表單已確認並完成 A4 輕量化分頁匯出！</h3>
-    <p id="exportFileStatsText" style="font-size:14.5px; color:var(--text-sub); margin-bottom:14px;">
-      已產生低容量、高清晰度 <strong>A4 規格 *.JPG</strong> 與 <strong>A4 自動分頁 *.PDF</strong> 檢核表單檔案。請點擊下方按鈕將資料存入使用者相簿或透過 LINE 傳送：
+    <p id="exportFileStatsText" style="font-size:14px; color:var(--text-sub); margin-bottom:10px;">
+      已產生低容量、高清晰度 <strong>A4 規格 *.JPG</strong> 與 <strong>A4 自動分頁 *.PDF</strong> 檢核表單檔案，請先選擇存檔類型：
     </p>
-    <div id="generatedPreviewWrap" style="margin-bottom:14px; text-align:center;">
-      <img id="generatedJpgPreview" src="" alt="A4表單預覽" style="max-width:100%; max-height:240px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.15);" />
+    <div id="generatedPreviewWrap" style="margin-bottom:10px; text-align:center;">
+      <img id="generatedJpgPreview" src="" alt="A4表單預覽" style="max-width:100%; max-height:200px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.15); -webkit-touch-callout:default;" />
     </div>
     <div class="step-hint" id="saveStepHint">步驟 1：請先選擇並儲存 *.JPG 或 *.PDF 檔案</div>
-    <div class="grid-2" style="margin-bottom:12px;">
+    <div class="grid-2" style="margin-bottom:10px;">
       <button type="button" class="neu-btn neu-btn-primary" id="btnSaveJpg" onclick="downloadGeneratedJpg()">📥 儲存 A4 *.JPG（存入相簿）</button>
       <button type="button" class="neu-btn neu-btn-primary" id="btnSavePdf" onclick="downloadGeneratedPdf()">📄 儲存 A4分頁 *.PDF</button>
     </div>
+    <div id="exportPagesGalleryWrap" class="export-gallery-wrap hidden">
+      <div class="export-gallery-tip">📱 <strong>安卓相簿存圖區：</strong>可直接點擊單張長圖一鍵存入相簿，或<strong>長按下方各頁縮圖 → 下載圖片</strong>：</div>
+      <button type="button" id="btnSaveMergedJpg" class="neu-btn" style="width:100%; margin-bottom:8px; font-size:13px;" onclick="downloadMergedLongJpg()">🖼️ 合併為 1 張完整長圖 JPG（安卓一鍵存入相簿）</button>
+      <div id="exportPagesGalleryGrid" class="export-gallery-grid"></div>
+    </div>
     <div id="lineShareStepWrap" class="line-reveal-wrap hidden">
-      <div class="step-hint" style="color:var(--success); margin-bottom:8px;">步驟 2：已完成存檔，現在可透過 LINE 傳送分享</div>
-      <button type="button" class="neu-btn neu-btn-line" id="btnModalLineShare" style="width:100%;" onclick="shareViaLine()">💬 立即以 LINE 傳送</button>
+      <div class="step-hint" style="color:var(--success); margin-bottom:8px;">步驟 2：已完成存檔，現在可透過 LINE 傳送檔案</div>
+      <button type="button" class="neu-btn neu-btn-line" id="btnModalLineShare" style="width:100%;" onclick="shareViaLine()">💬 立即以 LINE 傳送檔案</button>
     </div>
     <div class="modal-footer-actions">
       <button type="button" class="neu-btn" onclick="closeModal('exportResultModal')">關閉</button>
     </div>
+    <details class="debug-box" id="exportDebugDetails">
+      <summary>🔧 安卓存檔／傳送診斷資訊（DEBUG）</summary>
+      <pre id="exportDebugLog" class="debug-log-pre">尚未執行匯出</pre>
+    </details>
   </div>
 </div>
 
@@ -1729,13 +1834,151 @@ function renderPhotoGrid(state) {
 let isExporting = false;
 let lastSavedFormat = '';
 let lastGeneratedPdfBlob = null;
+let lastGeneratedJpgBlobs = [];
+let exportDebugLines = [];
+
+function appendExportDebug(msg) {
+  const ts = new Date().toTimeString().slice(0, 8);
+  exportDebugLines.push(`[${ts}] ${msg}`);
+  if (exportDebugLines.length > 30) exportDebugLines.shift();
+  const pre = document.getElementById('exportDebugLog');
+  if (pre) pre.textContent = exportDebugLines.join('\n');
+}
+
+function sanitizeFileName(raw) {
+  return String(raw || '工程檢核表單')
+    .replace(/[\\/:*?"<>|\r\n]+/g, '_')
+    .replace(/\s+/g, '_')
+    .replace(/_+/g, '_')
+    .replace(/^_|_$/g, '')
+    .slice(0, 80) || '工程檢核表單';
+}
+
+function detectBrowserEnv() {
+  const ua = navigator.userAgent || '';
+  const isAndroid = /Android/i.test(ua);
+  const isIOS = /iPhone|iPad|iPod/i.test(ua);
+  const isLine = /Line\//i.test(ua);
+  const isWebView = /; wv\)/i.test(ua) || isLine || /FBAN|FBAV|Instagram/i.test(ua);
+  const isChrome = /Chrome\//i.test(ua) && !/EdgA|OPR|SamsungBrowser/i.test(ua);
+  return { isAndroid, isIOS, isLine, isWebView, isChrome };
+}
+
+function triggerBlobDownload(blob, fileName) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = fileName;
+  a.rel = 'noopener';
+  a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => {
+    try { URL.revokeObjectURL(url); } catch (e) {}
+  }, 15000);
+}
+
+function renderExportPagesGallery() {
+  const wrap = document.getElementById('exportPagesGalleryWrap');
+  const grid = document.getElementById('exportPagesGalleryGrid');
+  if (!wrap || !grid) return;
+  if (!lastGeneratedJpgPages || lastGeneratedJpgPages.length === 0) {
+    wrap.classList.add('hidden');
+    grid.innerHTML = '';
+    return;
+  }
+  grid.innerHTML = lastGeneratedJpgPages.map((dataUrl, idx) => `
+    <div class="export-page-card">
+      <img src="${dataUrl}" alt="第 ${idx + 1} 頁" />
+      <button type="button" class="export-page-btn" onclick="downloadSingleJpgPage(${idx})">📥 存第 ${idx + 1} 頁</button>
+    </div>
+  `).join('');
+  const mergeBtn = document.getElementById('btnSaveMergedJpg');
+  if (mergeBtn) {
+    if (lastGeneratedJpgPages.length > 1) {
+      mergeBtn.classList.remove('hidden');
+    } else {
+      mergeBtn.classList.add('hidden');
+    }
+  }
+  wrap.classList.remove('hidden');
+}
+
+function downloadSingleJpgPage(idx) {
+  if (!lastGeneratedJpgBlobs || !lastGeneratedJpgBlobs[idx]) return;
+  const pageSuffix = lastGeneratedJpgBlobs.length > 1 ? `_P${idx + 1}` : '';
+  const fname = `${lastGeneratedFileName}${pageSuffix}.jpg`;
+  triggerBlobDownload(lastGeneratedJpgBlobs[idx], fname);
+  appendExportDebug(`單頁存檔 JPG: ${fname} (${Math.round(lastGeneratedJpgBlobs[idx].size / 1024)}KB)`);
+  revealLineShareButton('*.JPG', 'jpg');
+  showToast(`📥 已下載第 ${idx + 1} 頁 JPG（若無反應可長按圖片存圖）`);
+}
+
+function downloadMergedLongJpg() {
+  if (!lastGeneratedJpgPages || lastGeneratedJpgPages.length === 0) return;
+  if (lastGeneratedJpgPages.length === 1) {
+    downloadSingleJpgPage(0);
+    return;
+  }
+  // 限制合併總高度不超過 8000px，確保所有安卓裝置都能安全繪製
+  const maxPagesToMerge = Math.min(lastGeneratedJpgPages.length, 8);
+  const imgs = [];
+  let loaded = 0;
+  for (let i = 0; i < maxPagesToMerge; i++) {
+    const im = new Image();
+    im.onload = () => {
+      loaded++;
+      if (loaded === maxPagesToMerge) {
+        try {
+          const targetW = Math.min(imgs[0].width, 794);
+          const scale = targetW / imgs[0].width;
+          const totalH = imgs.reduce((sum, x) => sum + Math.round(x.height * scale), 0);
+          const c = document.createElement('canvas');
+          c.width = targetW;
+          c.height = totalH;
+          const ctx = c.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, targetW, totalH);
+          let y = 0;
+          imgs.forEach(x => {
+            const h = Math.round(x.height * scale);
+            ctx.drawImage(x, 0, y, targetW, h);
+            y += h;
+          });
+          const mergedUrl = c.toDataURL('image/jpeg', 0.68);
+          const mergedBlob = dataUrlToBlob(mergedUrl);
+          c.width = 0;
+          c.height = 0;
+          const fname = `${lastGeneratedFileName}_完整長圖.jpg`;
+          triggerBlobDownload(mergedBlob, fname);
+          appendExportDebug(`合併長圖存檔: ${fname} (${maxPagesToMerge}頁, ${Math.round(mergedBlob.size / 1024)}KB)`);
+          revealLineShareButton('完整長圖 *.JPG', 'jpg');
+          showToast(lastGeneratedJpgPages.length > maxPagesToMerge
+            ? `🖼️ 已存前 ${maxPagesToMerge} 頁合併長圖，完整多頁建議存 PDF`
+            : `🖼️ 已儲存完整長圖 JPG 至手機相簿／下載`);
+        } catch (err) {
+          appendExportDebug(`合併長圖失敗: ${err && err.message ? err.message : err}`);
+          showToast('⚠️ 合併長圖失敗，請改用單頁存圖或 PDF');
+        }
+      }
+    };
+    im.src = lastGeneratedJpgPages[i];
+    imgs.push(im);
+  }
+}
 
 async function confirmAndExportAll() {
   if (isExporting) return;
   const proj = getCurrentProject();
   if (!proj) return;
 
+  exportDebugLines = [];
+  const env = detectBrowserEnv();
+  appendExportDebug(`環境: Android=${env.isAndroid}, iOS=${env.isIOS}, LINE=${env.isLine}, WebView=${env.isWebView}, Chrome=${env.isChrome}`);
+
   if (typeof window.html2canvas !== 'function' || !window.jspdf || !window.jspdf.jsPDF) {
+    appendExportDebug('錯誤: html2canvas 或 jsPDF 未載入');
     showToast('❌ 匯出元件尚未載入，請確認網路連線後重新整理');
     return;
   }
@@ -1758,21 +2001,22 @@ async function confirmAndExportAll() {
   captureEl.classList.add('a4-exporting');
 
   try {
-    // 等待樣式重排完成，確保取得正確的 A4 內容高度
-    await new Promise(r => requestAnimationFrame(() => setTimeout(r, 80)));
+    await new Promise(r => requestAnimationFrame(() => setTimeout(r, 100)));
 
     const cssWidth = 794;
     const totalCssHeight = Math.max(captureEl.scrollHeight, captureEl.offsetHeight, 600);
     const a4Ratio = 297 / 210;
     const pageCssHeight = Math.floor(cssWidth * a4Ratio); // 約 1122px
     const totalPages = Math.max(1, Math.ceil(totalCssHeight / pageCssHeight));
+    appendExportDebug(`表單高度=${totalCssHeight}px, 預估 A4 頁數=${totalPages}`);
 
-    // 分段擷取：每次最多擷取 2 頁 A4 高度（約 2244px），徹底避開安卓 GPU 畫布上限與 OOM 閃退
-    const captureScale = totalPages > 12 ? 1.0 : 1.15;
+    // 分段擷取：每次最多 2 頁，避開安卓 GPU 畫布上限
+    const captureScale = totalPages > 10 ? 1.0 : 1.15;
     const pagesPerChunk = 2;
     const totalChunks = Math.ceil(totalPages / pagesPerChunk);
 
     lastGeneratedJpgPages = [];
+    lastGeneratedJpgBlobs = [];
     const { jsPDF } = window.jspdf;
     const pdf = new jsPDF({
       orientation: 'p',
@@ -1797,7 +2041,7 @@ async function confirmAndExportAll() {
       if (chunkH <= 0) break;
 
       if (confirmBtn) {
-        confirmBtn.textContent = `⏳ 正在產生 A4 檔案 (${Math.min(startPage + chunkPageCount, totalPages)}/${totalPages} 頁)...`;
+        confirmBtn.textContent = `⏳ 產生 A4 (${Math.min(startPage + chunkPageCount, totalPages)}/${totalPages} 頁)...`;
       }
 
       let chunkCanvas;
@@ -1815,9 +2059,9 @@ async function confirmAndExportAll() {
           logging: false
         });
       } catch (chunkErr) {
-        // 降級倍率重試單段
+        appendExportDebug(`分段 ${c + 1} 降級重試: ${chunkErr && chunkErr.message ? chunkErr.message : chunkErr}`);
         chunkCanvas = await html2canvas(captureEl, {
-          scale: 0.85,
+          scale: 0.8,
           width: cssWidth,
           height: chunkH,
           y: chunkY,
@@ -1828,6 +2072,10 @@ async function confirmAndExportAll() {
           backgroundColor: '#ffffff',
           logging: false
         });
+      }
+
+      if (!chunkCanvas || !chunkCanvas.width || !chunkCanvas.height) {
+        throw new Error(`分段 ${c + 1} 產生空白畫布`);
       }
 
       const actualScale = chunkCanvas.width / cssWidth;
@@ -1852,25 +2100,56 @@ async function confirmAndExportAll() {
           0, 0, pagePixelW, sliceH
         );
 
-        // 加上 A4 頁碼標記
+        // 若為最後一頁，先抽樣檢查是否有實質非白底內容（避免只有空白邊距產生多餘空白頁）
+        if (p > 0 && p === totalPages - 1) {
+          let hasContent = sliceH >= 90;
+          if (!hasContent) {
+            try {
+              const sampleH = Math.min(sliceH, pagePixelH);
+              const imgData = ctx.getImageData(0, 0, pagePixelW, sampleH).data;
+              let nonWhite = 0;
+              let sampled = 0;
+              for (let k = 0; k < imgData.length; k += 40) {
+                sampled++;
+                if (imgData[k] < 240 || imgData[k + 1] < 240 || imgData[k + 2] < 240) {
+                  nonWhite++;
+                }
+              }
+              hasContent = sampled > 0 && (nonWhite / sampled) >= 0.012;
+            } catch (e) {
+              hasContent = sliceH >= 60;
+            }
+          }
+          if (!hasContent) {
+            appendExportDebug(`略過尾頁空白邊距 (sliceH=${sliceH}px)`);
+            pageCanvas.width = 0;
+            pageCanvas.height = 0;
+            continue;
+          }
+        }
+
         ctx.fillStyle = '#64748b';
         ctx.font = 'bold 13px sans-serif';
         ctx.textAlign = 'right';
-        ctx.fillText(`第 ${p + 1} 頁 / 共 ${totalPages} 頁（A4規格）`, pageCanvas.width - 18, pageCanvas.height - 12);
+        ctx.fillText(`第 ${lastGeneratedJpgPages.length + 1} 頁（A4規格）`, pageCanvas.width - 18, pageCanvas.height - 12);
 
-        const pageJpgDataUrl = pageCanvas.toDataURL('image/jpeg', 0.62);
+        const pageJpgDataUrl = pageCanvas.toDataURL('image/jpeg', 0.68);
+        if (!pageJpgDataUrl || pageJpgDataUrl.length < 100) {
+          throw new Error(`第 ${p + 1} 頁 JPEG 編碼失敗`);
+        }
+        const jpgBlob = dataUrlToBlob(pageJpgDataUrl);
+        const pageIndex = lastGeneratedJpgPages.length;
         lastGeneratedJpgPages.push(pageJpgDataUrl);
-        totalJpgBytes += Math.round((pageJpgDataUrl.length * 3) / 4);
+        lastGeneratedJpgBlobs.push(jpgBlob);
+        totalJpgBytes += jpgBlob.size;
 
-        if (p > 0) pdf.addPage('a4', 'p');
+        if (pageIndex > 0) pdf.addPage('a4', 'p');
         pdf.addImage(pageJpgDataUrl, 'JPEG', margin, margin, usableW, usableH, undefined, 'FAST');
 
-        // 立即釋放單頁 canvas 記憶體
         pageCanvas.width = 0;
         pageCanvas.height = 0;
       }
 
-      // 立即釋放分段 canvas 記憶體
       chunkCanvas.width = 0;
       chunkCanvas.height = 0;
     }
@@ -1880,15 +2159,33 @@ async function confirmAndExportAll() {
     window.scrollTo(0, savedScrollY);
 
     const safeDate = proj.updatedAt.replace(/[:\s]/g, '-');
-    lastGeneratedFileName = `${proj.code}_${proj.name}_${currentSheetName}_${safeDate}`;
+    lastGeneratedFileName = sanitizeFileName(`${proj.code}_${proj.name}_${currentSheetName}_${safeDate}`);
 
-    const pdfBlob = pdf.output('blob');
+    const pdfArrayBuf = pdf.output('arraybuffer');
+    const pdfBlob = new Blob([pdfArrayBuf], { type: 'application/pdf' });
     lastGeneratedPdfBlob = pdfBlob;
     if (lastGeneratedPdfBlobUrl) URL.revokeObjectURL(lastGeneratedPdfBlobUrl);
     lastGeneratedPdfBlobUrl = URL.createObjectURL(pdfBlob);
 
     const jpgKB = Math.max(1, Math.round(totalJpgBytes / 1024));
     const pdfKB = Math.max(1, Math.round(pdfBlob.size / 1024));
+
+    // 預先檢測此裝置是否支援 Web Share API 傳送 PDF / JPG 檔案
+    let canSharePdf = false;
+    let canShareJpg = false;
+    try {
+      if (navigator.canShare) {
+        const testPdf = new File([pdfBlob], `${lastGeneratedFileName}.pdf`, { type: 'application/pdf' });
+        canSharePdf = !!navigator.canShare({ files: [testPdf] });
+        if (lastGeneratedJpgBlobs[0]) {
+          const testJpg = new File([lastGeneratedJpgBlobs[0]], `${lastGeneratedFileName}_P1.jpg`, { type: 'image/jpeg' });
+          canShareJpg = !!navigator.canShare({ files: [testJpg] });
+        }
+      }
+    } catch (e) {}
+    appendExportDebug(`產檔完成: 頁數=${lastGeneratedJpgPages.length}, JPG=${jpgKB}KB, PDF=${pdfKB}KB`);
+    appendExportDebug(`檔名: ${lastGeneratedFileName}`);
+    appendExportDebug(`系統分享支援: navigator.share=${!!navigator.share}, PDF檔案=${canSharePdf}, JPG檔案=${canShareJpg}`);
 
     const state = getSheetState(proj, currentSheetName);
     const ansCount = Object.keys(state.answers || {}).length;
@@ -1897,21 +2194,23 @@ async function confirmAndExportAll() {
       '確認完成匯出',
       proj,
       currentSheetName,
-      `A4共${totalPages}頁, JPG:${jpgKB}KB, PDF:${pdfKB}KB, 勾選:${ansCount}項, 照片:${photoCount}張`
+      `A4共${lastGeneratedJpgPages.length}頁, JPG:${jpgKB}KB, PDF:${pdfKB}KB, 勾選:${ansCount}項, 照片:${photoCount}張`
     );
 
     document.getElementById('generatedJpgPreview').src = lastGeneratedJpgPages[0] || '';
     document.getElementById('exportFileStatsText').innerHTML =
-      `已產生 <strong>A4 規格共 ${totalPages} 頁</strong> 輕量檔案（JPG 總計約 <strong>${jpgKB} KB</strong> ｜ PDF 約 <strong>${pdfKB} KB</strong>），請先選擇存檔類型：`;
+      `已產生 <strong>A4 規格共 ${lastGeneratedJpgPages.length} 頁</strong> 輕量檔案（JPG 總計約 <strong>${jpgKB} KB</strong> ｜ PDF 約 <strong>${pdfKB} KB</strong>），請先選擇存檔類型：`;
 
+    renderExportPagesGallery();
     resetExportModalSteps();
     document.getElementById('exportResultModal').classList.add('show');
-    showToast(`✅ 已產生 A4 共 ${totalPages} 頁（PDF ${pdfKB}KB）`);
+    showToast(`✅ 已產生 A4 共 ${lastGeneratedJpgPages.length} 頁（PDF ${pdfKB}KB）`);
   } catch (err) {
     captureEl.classList.remove('a4-exporting');
     btnsToHide.forEach(b => b.style.visibility = 'visible');
     window.scrollTo(0, savedScrollY);
     console.error(err);
+    appendExportDebug(`轉檔失敗: ${err && err.message ? err.message : String(err)}`);
     showToast('❌ 表單轉檔發生異常，請重試');
   } finally {
     isExporting = false;
@@ -1937,6 +2236,12 @@ function revealLineShareButton(savedTypeLabel, formatKey) {
   lastSavedFormat = formatKey || '';
   const lineWrap = document.getElementById('lineShareStepWrap');
   const hint = document.getElementById('saveStepHint');
+  const lineBtn = document.getElementById('btnModalLineShare');
+  if (lineBtn) {
+    lineBtn.textContent = formatKey === 'pdf'
+      ? '💬 立即以 LINE 傳送 PDF 檔案'
+      : '💬 立即以 LINE 傳送表單檔案';
+  }
   if (lineWrap) {
     lineWrap.classList.remove('hidden');
     setTimeout(() => {
@@ -1950,71 +2255,151 @@ function revealLineShareButton(savedTypeLabel, formatKey) {
 }
 
 function downloadGeneratedJpg() {
-  if (!lastGeneratedJpgPages || lastGeneratedJpgPages.length === 0) return;
+  if (!lastGeneratedJpgBlobs || lastGeneratedJpgBlobs.length === 0) {
+    showToast('⚠️ 尚未產生 JPG 檔案，請先點擊確認完成');
+    return;
+  }
 
-  // 直接觸發 JPG 檔案存檔，不提前彈出系統/LINE 分享視窗；存檔後才解鎖 LINE 傳送按鈕
-  lastGeneratedJpgPages.forEach((dataUrl, idx) => {
+  const env = detectBrowserEnv();
+  const total = lastGeneratedJpgBlobs.length;
+
+  // 第 1 頁必須在點擊事件內「同步」觸發下載，才能通過安卓 Chrome 使用者手勢驗證
+  const firstSuffix = total > 1 ? '_P1' : '';
+  const firstName = `${lastGeneratedFileName}${firstSuffix}.jpg`;
+  triggerBlobDownload(lastGeneratedJpgBlobs[0], firstName);
+  appendExportDebug(`同步下載 JPG 第1頁: ${firstName} (共${total}頁)`);
+
+  // 第 2~5 頁間隔下載；超過 5 頁則搭配下方逐頁相簿備援區避免安卓 Chrome 阻擋多檔下載
+  const autoLimit = Math.min(total, 5);
+  for (let idx = 1; idx < autoLimit; idx++) {
     setTimeout(() => {
-      const pageSuffix = lastGeneratedJpgPages.length > 1 ? `_P${idx + 1}` : '';
-      const blob = dataUrlToBlob(dataUrl);
-      const blobUrl = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = blobUrl;
-      a.download = `${lastGeneratedFileName}${pageSuffix}.jpg`;
-      a.rel = 'noopener';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
-    }, idx * 350);
-  });
+      const fname = `${lastGeneratedFileName}_P${idx + 1}.jpg`;
+      triggerBlobDownload(lastGeneratedJpgBlobs[idx], fname);
+    }, idx * 400);
+  }
 
   revealLineShareButton('*.JPG', 'jpg');
-  showToast(`📥 已開始儲存 ${lastGeneratedJpgPages.length} 張 A4 規格 JPG 檔案`);
+
+  if (env.isWebView || env.isLine) {
+    showToast('📱 內建瀏覽器若阻擋下載，請長按下方圖片「下載圖片」存入相簿，或改用 Chrome 開啟');
+  } else if (total > 5) {
+    showToast(`📥 已開始下載前 5 頁 JPG，其餘頁數請點擊下方「存第 N 頁」或改存單一 PDF`);
+  } else {
+    showToast(`📥 已開始儲存 ${total} 張 A4 JPG（請至「下載」或「相簿」查看）`);
+  }
 }
 
-function downloadGeneratedPdf() {
-  if (!lastGeneratedPdfBlobUrl) return;
-  const a = document.createElement('a');
-  a.href = lastGeneratedPdfBlobUrl;
-  a.download = `${lastGeneratedFileName}.pdf`;
-  a.rel = 'noopener';
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
+async function downloadGeneratedPdf() {
+  if (!lastGeneratedPdfBlob) {
+    showToast('⚠️ 尚未產生 PDF 檔案，請先點擊確認完成');
+    return;
+  }
+
+  const env = detectBrowserEnv();
+  const pdfFileName = `${lastGeneratedFileName}.pdf`;
+  appendExportDebug(`點擊儲存 PDF: ${pdfFileName} (${Math.round(lastGeneratedPdfBlob.size / 1024)}KB)`);
+
+  // 先同步觸發標準 Blob 下載（Android Chrome / 電腦瀏覽器直接存進「下載」資料夾）
+  triggerBlobDownload(lastGeneratedPdfBlob, pdfFileName);
+
+  // 若在安卓 LINE / WebView 內建瀏覽器，a.download 常被系統封鎖，補開新分頁供預覽與另存
+  if (env.isWebView || env.isLine) {
+    appendExportDebug('偵測為內建瀏覽器，嘗試以系統檢視開啟 PDF');
+    try {
+      const pdfFile = new File([lastGeneratedPdfBlob], pdfFileName, { type: 'application/pdf' });
+      if (navigator.share && navigator.canShare && navigator.canShare({ files: [pdfFile] })) {
+        await navigator.share({ files: [pdfFile], title: pdfFileName });
+        appendExportDebug('已透過系統分享選單另存 PDF');
+      } else if (lastGeneratedPdfBlobUrl) {
+        window.open(lastGeneratedPdfBlobUrl, '_blank');
+      }
+    } catch (e) {
+      appendExportDebug(`WebView PDF 備援結果: ${e && e.name ? e.name : e}`);
+    }
+  }
+
   revealLineShareButton('*.PDF', 'pdf');
-  showToast('📄 已開始儲存 A4 分頁輕量 PDF 檔案');
+  showToast(env.isWebView || env.isLine
+    ? '📄 若 LINE 內建瀏覽器阻擋下載，請改以 Chrome 開啟本頁'
+    : '📄 已開始儲存 A4 分頁 PDF（請至手機「檔案 → 下載」查看）');
 }
 
 async function shareViaLine() {
   const proj = getCurrentProject();
   if (!proj) return;
   const shareText = `【工程流程檢核表單】\n店編：${proj.code}\n店名：${proj.name}\n地址：${proj.addr}\n項目：${currentSheetName}\n修改日期：${proj.updatedAt}`;
+  const shareTitle = `${proj.code} ${proj.name} - ${currentSheetName}`;
 
-  // 優先依使用者剛存檔的格式透過系統分享傳送至 LINE（含實際檔案）
-  try {
-    let files = [];
+  appendExportDebug(`點擊 LINE 傳送 (上次存檔格式=${lastSavedFormat || '未指定'}, JPG頁數=${lastGeneratedJpgBlobs.length})`);
+
+  // 重要：不得在 navigator.share 之前執行任何非同步等待，否則安卓會失去手勢權限
+  // 同時僅傳遞 { files, title }（不混傳 text），避免安卓 LINE 丟棄附件只留文字
+  // 若 JPG 超過安卓單次 10 檔限制，自動改傳完整單一 PDF 檔
+  if (typeof navigator.share === 'function' && typeof navigator.canShare === 'function') {
+    const candidates = [];
+
     if (lastSavedFormat === 'pdf' && lastGeneratedPdfBlob) {
-      files = [new File([lastGeneratedPdfBlob], `${lastGeneratedFileName || '檢核表單'}.pdf`, { type: 'application/pdf' })];
-    } else if (lastGeneratedJpgPages && lastGeneratedJpgPages.length > 0) {
-      files = lastGeneratedJpgPages.map((dataUrl, i) => {
-        const blob = dataUrlToBlob(dataUrl);
-        const pageSuffix = lastGeneratedJpgPages.length > 1 ? `_P${i + 1}` : '';
-        return new File([blob], `${lastGeneratedFileName || '檢核表單'}${pageSuffix}.jpg`, { type: 'image/jpeg' });
+      candidates.push({
+        label: 'PDF 檔案',
+        files: [new File([lastGeneratedPdfBlob], `${lastGeneratedFileName || '檢核表單'}.pdf`, { type: 'application/pdf' })]
+      });
+    } else if (lastGeneratedJpgBlobs.length > 0 && lastGeneratedJpgBlobs.length <= 10) {
+      candidates.push({
+        label: `JPG 圖檔 (${lastGeneratedJpgBlobs.length} 張)`,
+        files: lastGeneratedJpgBlobs.map((blob, i) => {
+          const pageSuffix = lastGeneratedJpgBlobs.length > 1 ? `_P${i + 1}` : '';
+          return new File([blob], `${lastGeneratedFileName || '檢核表單'}${pageSuffix}.jpg`, { type: 'image/jpeg' });
+        })
       });
     }
-    if (files.length > 0 && navigator.canShare && navigator.canShare({ files })) {
-      await navigator.share({
-        files,
-        title: `${proj.code} ${proj.name} - ${currentSheetName}`,
-        text: shareText
+
+    // 備援候選：若 JPG 超過 10 張，優先改以單一 PDF 傳送全部頁數；或若 PDF 不支援則傳前 10 張 JPG
+    if (lastGeneratedPdfBlob && lastSavedFormat !== 'pdf') {
+      candidates.push({
+        label: '完整 A4 PDF（因圖片超過 10 張上限自動改傳 PDF）',
+        files: [new File([lastGeneratedPdfBlob], `${lastGeneratedFileName || '檢核表單'}.pdf`, { type: 'application/pdf' })]
       });
-      return;
     }
-  } catch (e) {
-    if (e && e.name === 'AbortError') return;
+    if (lastGeneratedJpgBlobs.length > 0 && lastSavedFormat === 'pdf') {
+      const sliceCount = Math.min(lastGeneratedJpgBlobs.length, 10);
+      candidates.push({
+        label: `JPG 圖檔 (前 ${sliceCount} 張)`,
+        files: lastGeneratedJpgBlobs.slice(0, sliceCount).map((blob, i) =>
+          new File([blob], `${lastGeneratedFileName || '檢核表單'}_P${i + 1}.jpg`, { type: 'image/jpeg' })
+        )
+      });
+    }
+
+    for (const cand of candidates) {
+      try {
+        if (navigator.canShare({ files: cand.files })) {
+          appendExportDebug(`呼叫系統分享: ${cand.label}`);
+          if (cand.label.includes('超過 10 張')) {
+            showToast('📄 頁數超過安卓單次 10 張圖檔限制，已自動改傳完整 PDF 檔');
+          }
+          await navigator.share({
+            files: cand.files,
+            title: shareTitle
+          });
+          appendExportDebug(`系統分享完成: ${cand.label}`);
+          return;
+        } else {
+          appendExportDebug(`canShare 回傳 false: ${cand.label}`);
+        }
+      } catch (e) {
+        if (e && e.name === 'AbortError') {
+          appendExportDebug('使用者取消系統分享');
+          return;
+        }
+        appendExportDebug(`分享失敗 (${cand.label}): ${e && e.message ? e.message : e}`);
+      }
+    }
+  } else {
+    appendExportDebug('此瀏覽器不支援 navigator.share 檔案分享');
   }
 
+  // 瀏覽器不支援檔案分享時（例如 LINE 內建瀏覽器或電腦瀏覽器），提示原因並開啟純文字分享
+  showToast('⚠️ 目前瀏覽器不支援網頁直接夾帶檔案給 LINE，請以 Chrome 開啟，或於 LINE 聊天室手動選取剛下載的檔案');
   const lineUrl = `https://line.me/R/msg/text/?${encodeURIComponent(shareText)}`;
   window.open(lineUrl, '_blank');
 }
